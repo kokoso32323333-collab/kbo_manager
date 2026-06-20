@@ -1,0 +1,17 @@
+# DuckDB 데이터베이스 파일 (앱 실행 시 자동 생성)
+*.db
+*.db.wal
+*.db.tmp/
+
+# Python 캐시
+__pycache__/
+*.pyc
+
+# 보고서 생성 도구 (제출 불필요, 선택적으로 제외)
+# make_report.js
+
+# OS / 에디터
+.DS_Store
+~$*.docx
+.vscode/
+.idea/
